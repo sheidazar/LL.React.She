@@ -13,15 +13,11 @@
 .ll-nav__logo {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-family: var(--ll-font-markazi);
-  font-size: 28px;
-  font-weight: 500;
-  color: var(--ll-primary-green);
 }
 
-.ll-nav__logo-mark {
-  font-size: 24px;
+.ll-nav__logo-img {
+  height: 32px;
+  width: auto;
 }
 
 .ll-nav__links {

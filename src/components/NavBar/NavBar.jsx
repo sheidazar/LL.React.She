@@ -1,4 +1,5 @@
 import { NavLink } from 'react-router-dom';
+import logo from '../../assets/LL_logo.png';
 import './NavBar.css';
 
 const NAV_LINKS = [
@@ -15,8 +16,7 @@ export default function NavBar() {
     <header className="ll-nav">
       <div className="ll-nav__inner container">
         <NavLink to="/" className="ll-nav__logo" aria-label="Little Lemon home">
-          <span className="ll-nav__logo-mark" aria-hidden="true">🍋</span>
-          <span>Little Lemon</span>
+          <img src={logo} alt="Little Lemon" className="ll-nav__logo-img" />
         </NavLink>
 
         <nav aria-label="Primary">

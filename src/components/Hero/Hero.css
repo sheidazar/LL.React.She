@@ -27,23 +27,12 @@
   margin-bottom: 32px;
 }
 
-.ll-hero__image-placeholder {
+.ll-hero__image-el {
+  width: 100%;
   aspect-ratio: 4 / 5;
+  object-fit: cover;
   border-radius: var(--ll-radius-md);
-  background: repeating-linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.08),
-    rgba(255, 255, 255, 0.08) 10px,
-    rgba(255, 255, 255, 0.03) 10px,
-    rgba(255, 255, 255, 0.03) 20px
-  );
-  border: 1px dashed rgba(255, 255, 255, 0.4);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: rgba(255, 255, 255, 0.6);
-  font-size: 13px;
-  font-family: monospace;
+  box-shadow: var(--ll-shadow-md);
 }
 
 @media (max-width: 900px) {

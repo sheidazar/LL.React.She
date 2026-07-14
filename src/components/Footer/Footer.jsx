@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import logo from '../../assets/LL_logo.png';
 import './Footer.css';
 
 const DOORMAT_LINKS = [
@@ -20,10 +21,7 @@ export default function Footer() {
     <footer className="ll-footer">
       <div className="container ll-footer__inner">
         <div className="ll-footer__brand">
-          <span className="ll-footer__logo" aria-hidden="true">
-            🍋
-          </span>
-          <span className="ll-type-card-title">Little Lemon</span>
+          <img src={logo} alt="Little Lemon" className="ll-footer__logo-img" />
         </div>
 
         <nav aria-label="Footer">

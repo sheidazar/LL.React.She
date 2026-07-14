@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import Button from '../Button/Button';
+import heroImage from '../../assets/LL_img_main.jpg';
 import './Hero.css';
 
 export default function Hero() {
@@ -20,10 +21,12 @@ export default function Hero() {
           </Link>
         </div>
 
-        <div className="ll-hero__image" role="img" aria-label="A signature Little Lemon dish">
-          <div className="ll-hero__image-placeholder">
-            <span>LL_img_main.jpg</span>
-          </div>
+        <div className="ll-hero__image">
+          <img
+            src={heroImage}
+            alt="A spread of Little Lemon's Mediterranean dishes"
+            className="ll-hero__image-el"
+          />
         </div>
       </div>
     </section>

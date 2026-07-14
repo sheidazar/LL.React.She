@@ -51,11 +51,6 @@ source of truth as the Figma Styles (`LL.V2`).
 
 ## Known gaps — action items before final submission
 
-- **Images**: `Hero`, `DishCard`, and any other image slots currently render
-  a dashed placeholder labeled with the expected filename (e.g.
-  `LL_img_main.jpg`). Export the real images from Figma (or the course
-  assets) into `src/assets/` and swap the placeholder `<div>` for an
-  `<img>` tag.
 - **`src/api.js`**: replace with the actual `api.js` (`fetchAPI`/`submitAPI`)
   provided in the Meta capstone instructions — the function signatures
   already match, so no other file needs to change.
@@ -64,6 +59,15 @@ source of truth as the Figma Styles (`LL.V2`).
   `OccasionSelector.jsx` if the Figma file changes again.
 - **Testimonials / About sections**: out of scope for this module per the
   build spec; stubbed as placeholder routes.
+
+## Assets
+
+`src/assets/` contains the exported images from the Figma file:
+`LL_logo.png`, `LL_img_main.jpg` (Hero), `LL_img_salad.jpg`,
+`LL_img_starter.jpg`, `LL_img_special.jpg` (dish cards), and
+`LL_img_chef.jpg` (unused for now — available for a future About /
+Testimonials section). All were resized and compressed for the web on
+import.
 
 ## Testing
 

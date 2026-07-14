@@ -3,12 +3,10 @@ import './DishCard.css';
 /**
  * LL.V2.Card
  */
-export default function DishCard({ name, price, description, imageFile }) {
+export default function DishCard({ name, price, description, image }) {
   return (
     <article className="ll-card">
-      <div className="ll-card__image-placeholder" role="img" aria-label={name}>
-        <span>{imageFile}</span>
-      </div>
+      <img src={image} alt={name} className="ll-card__image" />
 
       <div className="ll-card__body">
         <div className="ll-card__row">
