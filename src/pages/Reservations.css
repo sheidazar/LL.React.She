@@ -1,0 +1,20 @@
+.ll-reservations-hero {
+  background: var(--ll-primary-green);
+  padding-top: 56px;
+  padding-bottom: 56px;
+  text-align: center;
+}
+
+.ll-reservations-hero__title {
+  color: var(--ll-primary-yellow);
+  margin-bottom: 12px;
+}
+
+.ll-reservations-hero__subtitle {
+  color: #FFFFFF;
+}
+
+.ll-reservations-form-section {
+  padding-top: 56px;
+  padding-bottom: 72px;
+}

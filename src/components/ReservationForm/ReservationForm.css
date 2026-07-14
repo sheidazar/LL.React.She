@@ -1,0 +1,55 @@
+.ll-reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 40px;
+  background: var(--ll-neutral-lightest);
+  border-radius: var(--ll-radius-md);
+  box-shadow: var(--ll-shadow-md);
+}
+
+.ll-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ll-field__label {
+  color: var(--ll-neutral-text-footer);
+}
+
+.ll-field__input {
+  height: 45px;
+  padding: 0 14px;
+  border-radius: var(--ll-radius-md);
+  border: 1px solid var(--ll-neutral-border);
+  background: #FFFFFF;
+  font-family: var(--ll-font-karla);
+  font-size: 15px;
+  color: var(--ll-neutral-text-footer);
+}
+
+.ll-field__input:focus-visible {
+  outline: 2px solid var(--ll-primary-green);
+  outline-offset: 1px;
+}
+
+.ll-field__input--textarea {
+  height: auto;
+  padding: 12px 14px;
+  resize: vertical;
+}
+
+.ll-field__error {
+  margin: 0;
+  font-family: var(--ll-font-karla);
+  font-size: 12px;
+  color: #B3261E;
+}
+
+.ll-reservation-form__success {
+  text-align: center;
+  gap: 8px;
+}

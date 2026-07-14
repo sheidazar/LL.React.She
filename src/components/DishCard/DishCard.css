@@ -1,0 +1,55 @@
+.ll-card {
+  background: var(--ll-neutral-lightest);
+  border-radius: var(--ll-radius-md);
+  overflow: hidden;
+  box-shadow: var(--ll-shadow-sm);
+}
+
+.ll-card__image-placeholder {
+  aspect-ratio: 16 / 10;
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(73, 94, 87, 0.08),
+    rgba(73, 94, 87, 0.08) 10px,
+    rgba(73, 94, 87, 0.03) 10px,
+    rgba(73, 94, 87, 0.03) 20px
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ll-neutral-text-muted);
+  font-size: 12px;
+  font-family: monospace;
+}
+
+.ll-card__body {
+  padding: 20px;
+}
+
+.ll-card__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ll-card__price {
+  color: var(--ll-primary-green);
+  white-space: nowrap;
+}
+
+.ll-card__description {
+  color: var(--ll-neutral-text-muted);
+  margin-bottom: 16px;
+}
+
+.ll-card__footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ll-card__delivery-icon {
+  font-size: 16px;
+}

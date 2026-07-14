@@ -1,0 +1,45 @@
+.ll-highlights {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+.ll-highlights__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.ll-highlights__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+}
+
+.ll-highlights__pill {
+  padding: 8px 20px;
+  border-radius: 999px;
+  background: var(--ll-neutral-lightest);
+  color: var(--ll-primary-green);
+}
+
+.ll-highlights__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--ll-gutter);
+}
+
+@media (max-width: 900px) {
+  .ll-highlights__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ll-highlights__grid {
+    grid-template-columns: 1fr;
+  }
+}

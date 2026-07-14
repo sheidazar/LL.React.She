@@ -1,0 +1,32 @@
+.ll-btn {
+  font-family: var(--ll-font-karla);
+  font-weight: 500;
+  font-size: 18px;
+  padding: 14px 28px;
+  border-radius: var(--ll-radius-md);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.ll-btn:active {
+  transform: translateY(1px);
+}
+
+.ll-btn--primary {
+  background: var(--ll-primary-yellow);
+  color: var(--ll-neutral-text-footer);
+}
+
+.ll-btn--primary:hover {
+  box-shadow: var(--ll-shadow-md);
+}
+
+.ll-btn--secondary {
+  background: transparent;
+  color: var(--ll-primary-green);
+  border: 2px solid var(--ll-primary-green);
+}
+
+.ll-btn--secondary:hover {
+  background: var(--ll-primary-green);
+  color: #FFFFFF;
+}

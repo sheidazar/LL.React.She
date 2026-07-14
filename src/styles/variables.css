@@ -1,0 +1,100 @@
+:root {
+  /* LL.V2/Colors — Primary */
+  --ll-primary-yellow: #F4CE14;
+  --ll-primary-green: #495E57;
+
+  /* LL.V2/Colors — Neutral */
+  --ll-neutral-border: #C8CBC8;
+  --ll-neutral-text-muted: #5F5E5A;
+  --ll-neutral-text-footer: #333333;
+  --ll-neutral-lightest: #EDEFEE;
+
+  /* Core */
+  --ll-radius-md: 16px;
+  --ll-font-karla: 'Karla', sans-serif;
+  --ll-font-markazi: 'Markazi Text', serif;
+
+  /* Grid */
+  --ll-margin: 60px;
+  --ll-gutter: 24px;
+
+  /* Shadow used across cards / dropdown */
+  --ll-shadow-sm: 0 2px 8px rgba(51, 51, 51, 0.08);
+  --ll-shadow-md: 0 8px 24px rgba(51, 51, 51, 0.12);
+}
+
+/* LL.V2/Typography */
+
+.ll-type-display-title {
+  font-family: var(--ll-font-markazi);
+  font-weight: 500; /* Medium */
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.ll-type-sub {
+  font-family: var(--ll-font-markazi);
+  font-weight: 400; /* Regular */
+  font-size: 40px;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+.ll-type-section-title {
+  font-family: var(--ll-font-karla);
+  font-weight: 800; /* Extra Bold */
+  font-size: 20px;
+  line-height: normal;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.ll-type-section-cat {
+  font-family: var(--ll-font-karla);
+  font-weight: 800;
+  font-size: 16px;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+.ll-type-generic {
+  font-family: var(--ll-font-karla);
+  font-weight: 800;
+  font-size: 48px;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+.ll-type-card-title {
+  font-family: var(--ll-font-karla);
+  font-weight: 700; /* Bold */
+  font-size: 18px;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+.ll-type-cta-lead {
+  font-family: var(--ll-font-karla);
+  font-weight: 500; /* Medium */
+  font-size: 18px;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+.ll-type-highlight {
+  font-family: var(--ll-font-karla);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+.ll-type-paragraph {
+  font-family: var(--ll-font-karla);
+  font-weight: 400; /* Regular */
+  font-size: 12px;
+  line-height: normal;
+  letter-spacing: 0;
+  max-width: 65ch;
+}
