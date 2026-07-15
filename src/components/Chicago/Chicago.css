@@ -1,0 +1,37 @@
+.ll-chicago {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+.ll-chicago__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--ll-gutter);
+  align-items: center;
+}
+
+.ll-chicago__location {
+  color: var(--ll-primary-green);
+  margin-bottom: 16px;
+}
+
+.ll-chicago__text {
+  font-size: 16px;
+  max-width: 55ch;
+}
+
+.ll-chicago__image-el {
+  width: 100%;
+  border-radius: var(--ll-radius-md);
+  box-shadow: var(--ll-shadow-md);
+}
+
+@media (max-width: 900px) {
+  .ll-chicago__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .ll-chicago__image {
+    order: -1;
+  }
+}
