@@ -18,3 +18,21 @@
   padding-top: 56px;
   padding-bottom: 72px;
 }
+
+.ll-reservations-hero__summary {
+  list-style: none;
+  margin: 24px auto;
+  padding: 20px 24px;
+  max-width: 320px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: var(--ll-radius-md);
+  color: #FFFFFF;
+  text-align: left;
+  display: grid;
+  gap: 8px;
+}
+
+.ll-reservations-hero__cta {
+  display: inline-block;
+  margin-top: 16px;
+}

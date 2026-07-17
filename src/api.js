@@ -1,22 +1,32 @@
 /**
- * Placeholder for the course-provided seed API (fetchAPI / submitAPI from api.js).
- * Replace this file with the actual seed.js supplied by the Meta capstone
- * instructions once available — the function signatures below match it,
- * so no other code needs to change.
+ * Wrapper around the Meta Front-End Capstone seed API.
+ *
+ * The real `fetchAPI` / `submitAPI` functions are loaded via the <script>
+ * tag in public/index.html (courseraap/capstone/api.js). That script
+ * declares them with `const`, so they live only as bare identifiers in the
+ * page's global lexical scope — NOT as properties on `window`. See
+ * src/vendor/courseApi.js for the bridge that reads them safely; this
+ * module just adds Date-coercion on top and is what the rest of the app
+ * imports from.
  */
+import { rawFetchAPI, rawSubmitAPI } from './vendor/courseApi';
 
-const BASE_TIMES = ['17:00', '18:00', '19:00', '20:00', '21:00', '22:00'];
+function toLocalDate(dateInput) {
+  if (dateInput instanceof Date) return dateInput;
+
+  // Parse a 'YYYY-MM-DD' string (the format <input type="date"> gives us)
+  // as a *local* date. `new Date('YYYY-MM-DD')` parses as UTC midnight,
+  // which can silently shift the day backwards in negative-UTC-offset
+  // timezones — exactly the kind of bug that would make "available times"
+  // look wrong for no obvious reason.
+  const [year, month, day] = String(dateInput).split('-').map(Number);
+  return new Date(year, (month || 1) - 1, day || 1);
+}
 
 export function fetchAPI(date) {
-  // Deterministic pseudo-availability so the UI has something to render
-  // before the real seed script is dropped in.
-  const seed = new Date(date).getDate() || 1;
-  return BASE_TIMES.filter((_, index) => (seed + index) % 2 === 0);
+  return rawFetchAPI(toLocalDate(date));
 }
 
 export function submitAPI(formData) {
-  // Simulates a network call that always succeeds.
-  // eslint-disable-next-line no-console
-  console.log('Reservation submitted:', formData);
-  return true;
+  return rawSubmitAPI(formData);
 }
